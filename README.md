@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/ulises-casero-dev">
-    <img src="assets/banner.png" alt="Banner" width="100%" />
+    <img src="assets/banner.jpg" alt="Banner" width="100%" />
   </a>
 </p>
 
